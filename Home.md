@@ -1,1 +1,1 @@
-My name is Rajesh Tummalapalli. I am studying computer science I liked this course BAT 120, So I enrolled in this class.
+My name is Rajesh Tummalapalli. I am majoring in Computer Science. I am from India.
